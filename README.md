@@ -8,6 +8,11 @@
 >Use the Voron Trident assembly guide to build the bed front arms and the A/B motor mounts. Please note that the orientation of some bolts are different from the original. You also have to replace one of the bolts with a 5mm shaft to allow the motor mout to sit flush to the top extrusion. https://github.com/VoronDesign/Voron-Trident/blob/main/Manual/Assembly_Manual_Trident.pdf Refer to the BFI idlers to print the original STLs for carrier and front. https://github.com/clee/VoronBFI
 >
 
+## Mk2 updates!
+Replace the two upper front z-rod mounts. Move the horizontal front extrusion/beam down so it sits about 210mm below the top extrusions. That change will give you easier access to the completed prints.
+
+![MK2](mk2.jpg)
+
 ## Some key information the design and build:
 
 - Max printable area 215x230x220, (X restricted by toolhead width)
