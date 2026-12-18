@@ -9,7 +9,7 @@
 >
 
 ## Mk2 updates!
-Replace the two upper front z-rod mounts. Move the horizontal front extrusion/beam down, so it's positioned about 210mm below the top extrusions. That change will give you easier access to the completed prints.
+Replace the two upper front z-rod mounts. Move the horizontal front extrusion/beam down, so it's positioned about 210mm below the top extrusions. That change will give you easier access to the completed prints. A new cpap mount for 2x5015s will also be added later. (It's similar to the one on the RIFF MAX and the upcoming RIFF120Mk2).
 
 ![MK2](mk2.jpg)
 
