@@ -9,7 +9,7 @@
 >
 
 ## Mk2 updates!
-Replace the two upper front z-rod mounts. Move the horizontal front extrusion/beam down, so it's positioned about 210mm below the top extrusions. That change will give you easier access to the completed prints. A new improved cpap mount with separate duct for 2x5015s has beed added. Much easier to print without supports).
+Replace the two upper front z-rod mounts. Move the horizontal front extrusion/beam down, so it's positioned about 210mm below the top extrusions. That change will give you easier access to the completed prints. A new improved cpap mount with separate duct for 2x5015s has beed added. Much easier to print without supports.
 
 ![MK2](mk2.jpg)
 
